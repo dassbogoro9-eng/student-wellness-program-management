@@ -1,1 +1,1 @@
-# Student Wellness Program Management
+Develop a health platform with screening coordination, intervention services, resource referral, and outcome tracking for student wellness program management providers. Clarity smart contract manages student wellness records, intervention service logging, resource referral coordination, and health outcome tracking. The system records baseline and current wellness scores, intervention completion status, and progress metrics enabling healthcare providers to coordinate comprehensive student wellness initiatives with outcome accountability.
